@@ -1,0 +1,46 @@
+Mohammedi Non-Commercial / Commercial Share License 1.0
+Copyright (c) 2026 Aissa Mohammedi
+
+IMPORTANT: This is a custom source-available license, not an OSI-approved open-source license. It is not legal advice. The Licensor recommends review by qualified legal counsel before relying on it.
+
+1. Definitions
+
+"Work" means the source code, documentation, build files, and other materials in this repository that are authored by Aissa Mohammedi and expressly offered under this License. Third-party components are not relicensed by this License and remain under their respective license terms.
+
+"Licensor" means Aissa Mohammedi.
+
+"User" means an individual or legal entity exercising rights in the Work.
+
+"Commercial Use" means using, copying, modifying, distributing, incorporating, hosting, or providing the Work or a derivative as part of a business, trade, commercial service, or other activity intended to generate revenue or provide a commercial advantage. Internal business or organizational use is Commercial Use even if the Work is not separately sold.
+
+"Using Entity" means the legal entity, or sole proprietor where applicable, that exercises or directs Commercial Use. If multiple affiliated entities separately use or direct use of the Work, each is a Using Entity.
+
+"Gross Revenue" means all revenue recognized by the Using Entity from all sources during a period in which it engages in Commercial Use, before deduction of operating costs, salaries, or other expenses. It is not limited to revenue directly attributable to the Work.
+
+2. Non-commercial permission
+
+Subject to this License, the Licensor grants the User a worldwide, non-exclusive, royalty-free permission to use, reproduce, study, modify, and share the Work for non-commercial purposes. Any shared copy or derivative must retain this License, the copyright notice, and attribution to Aissa Mohammedi. This permission does not authorize Commercial Use.
+
+3. Commercial use and royalty
+
+Commercial Use is permitted only while the User complies with this section. For every fiscal quarter in which a Using Entity engages in Commercial Use, that Using Entity must pay the Licensor a royalty equal to ten percent (10%) of that Using Entity's Gross Revenue for the quarter. The royalty base includes Gross Revenue from all sources and is not limited to sales, services, or products involving the Work.
+
+Within thirty (30) days after the end of each such fiscal quarter, the Using Entity must provide the Licensor a written statement of its Gross Revenue for that quarter and pay the royalty due. The Using Entity must keep records sufficient to substantiate each statement for at least four (4) years and provide relevant records for reasonable verification on written notice. A good-faith disagreement about a statement or payment should first be addressed by written discussion between the parties.
+
+The royalty obligation applies for each quarter in which Commercial Use occurs, including a quarter in which use begins or ends. If the Using Entity has no Gross Revenue for a quarter, the royalty for that quarter is zero, but the reporting obligation remains. The parties may replace these terms only by a separate written agreement signed by the Licensor and the Using Entity.
+
+4. Conditions and termination
+
+The User may not remove or misrepresent the attribution or this License, impose terms that negate the rights granted here for non-commercial use, or claim that the Work is an official GitHub product or endorsed by GitHub, Inc. The GitHub name and trademarks are not licensed by this document.
+
+Any rights under this License terminate automatically if the User materially breaches it. Upon termination, the User must stop the activity that is outside the granted permission. Rights may be reinstated by the Licensor in writing. Termination does not waive royalties or reporting obligations accrued before termination.
+
+5. No warranty and limitation
+
+The Work is provided "AS IS", without warranties or conditions of any kind, express or implied, to the maximum extent permitted by applicable law. The Licensor is not liable for claims or damages arising from use of the Work, except to the extent such exclusion is prohibited by law.
+
+6. General
+
+If a provision is held unenforceable, it will be limited to the minimum extent necessary, and the remaining provisions will remain in effect. No waiver is effective unless made in writing. This License does not create a partnership, agency, or employment relationship. Applicable law and venue are to be determined by the parties in a separate signed agreement or, absent one, by the rules of the competent court.
+
+Questions or requests for written commercial authorization: contact Aissa Mohammedi through the contact information in the repository owner’s GitHub profile.
