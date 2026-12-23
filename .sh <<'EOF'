@@ -1,0 +1,32 @@
+cat > ~/github-os-go.sh <<'EOF'
+#!/usr/bin/env bash
+# Démarre l'ISO avec 3 Go d'espace d'installation dès le boot
+set -uo pipefail
+cd ~/github-os-qemu || exit 1
+ISO=github-os-1.0-bootable.iso
+pkill -f qemu-system; sleep 2
+
+# 1. Extraire noyau, initramfs et menu GRUB de l'ISO
+mkdir -p boot-extrait
+for f in vmlinuz-lts initramfs-lts grub/grub.cfg; do
+  xorriso -osirrox on -indev "$ISO" -extract /boot/$f boot-extrait/$(basename $f) 2>/dev/null
+done
+ls boot-extrait/vmlinuz-lts boot-extrait/initramfs-lts || { echo "Noyau introuvable dans l'ISO"; exit 1; }
+
+# 2. Reprendre les options de démarrage de ton ISO et ajouter la taille
+OPTS=$(grep -m1 -E '^\s*linux' boot-extrait/grub.cfg | sed -E 's/^\s*linux\S*\s+\S+\s*//')
+[ -n "$OPTS" ] || OPTS="modules=loop,squashfs,sd-mod,usb-storage"
+OPTS="$OPTS rootflags=size=3G"
+echo "Options : $OPTS"
+
+# 3. Lancer : 3 Go de RAM, noyau direct, ISO toujours branchée
+ACCEL="-accel tcg"; [ -w /dev/kvm ] && ACCEL="-enable-kvm -cpu host"
+qemu-system-x86_64 $ACCEL -m 3072 -smp 2 \
+  -kernel boot-extrait/vmlinuz-lts -initrd boot-extrait/initramfs-lts \
+  -append "$OPTS" \
+  -cdrom "$ISO" \
+  -drive file=cache.qcow2,if=virtio,format=qcow2 \
+  -netdev user,id=n0 -device virtio-net,netdev=n0 \
+  -vga virtio -display gtk
+EOF
+bash ~/github-os-go.sh
